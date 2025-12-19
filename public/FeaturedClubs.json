@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Photography Club", "members": 124 },
+  { "id": 2, "name": "Chess Club", "members": 200 },
+  { "id": 3, "name": "Robotics Club", "members": 87 },
+  { "id": 4, "name": "Drama Club", "members": 150 },
+  { "id": 5, "name": "Music Club", "members": 172 },
+  { "id": 6, "name": "Coding Club", "members": 291 }
+]
